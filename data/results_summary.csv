@@ -1,0 +1,2 @@
+project,model,alpha,cv_roc_auc_mean,cv_roc_auc_std,test_accuracy,test_balanced_accuracy,test_macro_f1,test_roc_auc
+07,Neural network (MLP),1.0,0.9076400560224089,0.04566738322074741,0.9038461538461539,0.9047619047619048,0.9035250463821892,0.9479166666666666
